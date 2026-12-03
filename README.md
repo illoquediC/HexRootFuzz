@@ -130,7 +130,7 @@ ffuf \
 
 Los usuarios son los únicos responsables de asegurarse de tener permiso explícito antes de probar cualquier objetivo.
 
-Las pruebas de seguridad no autorizadas pueden infringir las leyes o los términos de servicio.
+*Las pruebas de seguridad no autorizadas pueden infringir las leyes o los términos de servicio.*
 
 ---
 
