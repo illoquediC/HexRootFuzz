@@ -11,9 +11,9 @@ En lugar de ejecutar manualmente comandos en la terminal, HexRootFuzz proporcion
 ---
 
 <p align="center" width="100%">
-<img src="https://github.com/Jaypsmall/HexRootFuzz/blob/master/assets/image2.png" width="30%" />
-<img src="https://github.com/Jaypsmall/HexRootFuzz/blob/master/assets/image3.png" width="30%" />
-<img src="https://github.com/Jaypsmall/HexRootFuzz/blob/master/assets/image4.png" width="30%" />
+<img src="https://github.com/Jaypsmall/HexRootFuzz/blob/master/assets/image2.png" width="33%" />
+<img src="https://github.com/Jaypsmall/HexRootFuzz/blob/master/assets/image3.png" width="33%" />
+<img src="https://github.com/Jaypsmall/HexRootFuzz/blob/master/assets/image4.png" width="33%" />
 </p>
 
 ---
